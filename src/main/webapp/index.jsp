@@ -15,6 +15,10 @@
 <h2>Welcome, <%= session.getAttribute("user") %>!</h2>
 <p>You are now logged in.</p>
 
+<p><a href="sneaker">Order Page</a></p>
+
+<p><a href="products">Products Page</a></p>
+
 <a href="logout">Logout</a>
 
 </body>
